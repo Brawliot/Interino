@@ -1,6 +1,12 @@
 {
-  "generado": "2026-11-28T16:40:54",
+  "generado": "2026-11-29T16:45:47",
   "cambios": [
-    "admin:laboral/grupo-v-ordenanza"
+    "admin:funcionario/cuerpo-superior-patrimonio-historico",
+    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-prevencion-de-riesgos-laborales-0",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-forestal",
+    "admin:funcionario/cuerpo-tecnico-logopedia",
+    "admin:funcionario/cuerpo-tecnico-terapia-ocupacional",
+    "admin:laboral/grupo-iii-auxiliar-tecnico-educativo",
+    "admin:laboral/grupo-iv-vigilante-de-carreteras"
   ]
 }
