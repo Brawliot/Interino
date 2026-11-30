@@ -1,12 +1,13 @@
 {
-  "generado": "2026-11-29T16:45:47",
+  "generado": "2026-11-30T20:52:07",
   "cambios": [
-    "admin:funcionario/cuerpo-superior-patrimonio-historico",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-prevencion-de-riesgos-laborales-0",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-forestal",
-    "admin:funcionario/cuerpo-tecnico-logopedia",
-    "admin:funcionario/cuerpo-tecnico-terapia-ocupacional",
-    "admin:laboral/grupo-iii-auxiliar-tecnico-educativo",
-    "admin:laboral/grupo-iv-vigilante-de-carreteras"
+    "admin:funcionario/cuerpo-superior-juridica",
+    "admin:funcionario/cuerpo-superior-ingenieria-industrial",
+    "admin:funcionario/cuerpo-superior-medicina",
+    "admin:funcionario/cuerpo-tecnico-educacion-social",
+    "admin:funcionario/cuerpo-tecnico-arquitectura-tecnica",
+    "admin:funcionario/cuerpo-tecnico-gestion-administrativa",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-de-obras-publicas",
+    "admin:laboral/grupo-iv-auxiliar-de-enfermeria"
   ]
 }
