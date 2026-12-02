@@ -1,13 +1,17 @@
 {
-  "generado": "2026-11-30T20:52:07",
+  "generado": "2026-12-02T05:27:31",
   "cambios": [
+    "admin:funcionario/cuerpo-ejecutivo-administrativos",
+    "admin:funcionario/cuerpo-auxiliar-auxiliar",
+    "admin:funcionario/cuerpo-superior-administracion-general",
+    "admin:funcionario/cuerpo-superior-farmacia",
     "admin:funcionario/cuerpo-superior-juridica",
-    "admin:funcionario/cuerpo-superior-ingenieria-industrial",
-    "admin:funcionario/cuerpo-superior-medicina",
-    "admin:funcionario/cuerpo-tecnico-educacion-social",
-    "admin:funcionario/cuerpo-tecnico-arquitectura-tecnica",
-    "admin:funcionario/cuerpo-tecnico-gestion-administrativa",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-de-obras-publicas",
+    "admin:funcionario/cuerpo-superior-quimica",
+    "admin:funcionario/cuerpo-tecnico-enfermeria",
+    "admin:funcionario/cuerpo-tecnico-escala-educativa",
+    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-prevencion-en-riesgos-laborales",
+    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-sistemas-e-informatica",
+    "admin:funcionario/cuerpo-tecnico-trabajo-social",
     "admin:laboral/grupo-iv-auxiliar-de-enfermeria"
   ]
 }
