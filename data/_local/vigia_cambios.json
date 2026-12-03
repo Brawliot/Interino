@@ -1,17 +1,20 @@
 {
-  "generado": "2026-12-02T05:27:31",
+  "generado": "2026-12-03T09:50:44",
   "cambios": [
-    "admin:funcionario/cuerpo-ejecutivo-administrativos",
-    "admin:funcionario/cuerpo-auxiliar-auxiliar",
-    "admin:funcionario/cuerpo-superior-administracion-general",
-    "admin:funcionario/cuerpo-superior-farmacia",
-    "admin:funcionario/cuerpo-superior-juridica",
-    "admin:funcionario/cuerpo-superior-quimica",
-    "admin:funcionario/cuerpo-tecnico-enfermeria",
-    "admin:funcionario/cuerpo-tecnico-escala-educativa",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-prevencion-en-riesgos-laborales",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-sistemas-e-informatica",
+    "admin:funcionario/cuerpo-superior-escala-superior-sanitarios-locales-veterinaria",
+    "admin:funcionario/cuerpo-superior-medicina",
+    "admin:funcionario/cuerpo-tecnico-arquitectura-tecnica",
+    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-enfermeria",
+    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-prevencion-de-riesgos-laborales",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-de-minas",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-de-obras-publicas",
+    "admin:funcionario/cuerpo-tecnico-logopedia",
+    "admin:funcionario/cuerpo-tecnico-terapia-ocupacional",
     "admin:funcionario/cuerpo-tecnico-trabajo-social",
-    "admin:laboral/grupo-iv-auxiliar-de-enfermeria"
+    "admin:laboral/grupo-iii-auxiliar-tecnico-educativo",
+    "admin:laboral/grupo-iv-auxiliar-de-enfermeria",
+    "admin:laboral/grupo-iv-ayudante-de-cocina",
+    "admin:laboral/grupo-iv-auxiliar-de-laboratorio",
+    "admin:laboral/grupo-iv-vigilante-de-carreteras"
   ]
 }
