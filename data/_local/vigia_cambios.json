@@ -1,16 +1,10 @@
 {
-  "generado": "2026-12-05T16:53:20",
+  "generado": "2026-12-06T16:52:32",
   "cambios": [
-    "admin:funcionario/cuerpo-superior-ingenieria-agronomica",
-    "admin:funcionario/cuerpo-superior-ingenieria-de-caminos-canales-y-puertos",
-    "admin:funcionario/cuerpo-superior-veterinaria",
-    "admin:funcionario/cuerpo-tecnico-educacion-social",
-    "admin:funcionario/cuerpo-tecnico-escala-educativa",
-    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-fisioterapia",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-archivos-bibliotecas-y-museos-archivos",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-archivos-bibliotecas-y-museos-museos",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-agricola",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-en-topografia",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-forestal"
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-de-obras-publicas",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-industrial",
+    "admin:laboral/grupo-iv-auxiliar-de-enfermeria",
+    "admin:laboral/grupo-iv-ayudante-de-cocina",
+    "admin:laboral/grupo-v-ordenanza"
   ]
 }
