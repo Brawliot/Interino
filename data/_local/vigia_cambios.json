@@ -1,11 +1,7 @@
 {
-  "generado": "2026-12-08T20:01:44",
+  "generado": "2026-12-11T01:08:40",
   "cambios": [
-    "admin:funcionario/cuerpo-tecnico-arquitectura-tecnica",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-en-topografia",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-de-minas",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-industrial",
-    "admin:laboral/grupo-iii-auxiliar-tecnico-educativo",
-    "admin:laboral/grupo-iv-vigilante-de-carreteras"
+    "admin:funcionario/cuerpo-tecnico-gestion-administrativa",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-forestal"
   ]
 }
