@@ -1,7 +1,25 @@
 {
-  "generado": "2026-12-11T01:08:40",
+  "generado": "2026-12-12T01:12:46",
   "cambios": [
-    "admin:funcionario/cuerpo-tecnico-gestion-administrativa",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-forestal"
+    "admin:funcionario/cuerpo-superior-quimica",
+    "admin:funcionario/cuerpo-tecnico-escala-educativa",
+    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-archivos-bibliotecas-y-museos-museos",
+    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-enfermeria",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-en-topografia",
+    "admin:funcionario/cuerpo-tecnico-logopedia",
+    "admin:funcionario/cuerpo-tecnico-trabajo-social",
+    "admin:laboral/grupo-iv-auxiliar-de-enfermeria",
+    "admin:laboral/grupo-iv-auxiliar-de-laboratorio",
+    "admin:laboral/grupo-iv-ayudante-de-cocina",
+    "admin:laboral/grupo-iv-vigilante-de-carreteras",
+    "educacion:disponibles:0597",
+    "educacion:disponibles:0590",
+    "educacion:disponibles:0591",
+    "educacion:disponibles:0592",
+    "educacion:disponibles:0593",
+    "educacion:disponibles:0594",
+    "educacion:disponibles:0595",
+    "educacion:disponibles:0596",
+    "educacion:disponibles:0598"
   ]
 }
