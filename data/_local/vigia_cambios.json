@@ -1,16 +1,7 @@
 {
-  "generado": "2026-12-12T23:45:05",
+  "generado": "2026-12-13T23:33:54",
   "cambios": [
-    "admin:funcionario/cuerpo-superior-ingenieria-de-caminos-canales-y-puertos",
-    "admin:funcionario/cuerpo-superior-juridica",
-    "admin:funcionario/cuerpo-tecnico-educacion-social",
-    "admin:funcionario/cuerpo-tecnico-enfermeria",
-    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-educacion-social",
-    "admin:funcionario/cuerpo-tecnico-arquitectura-tecnica",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-archivos-bibliotecas-y-museos-archivos",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-prevencion-en-riesgos-laborales",
-    "admin:funcionario/cuerpo-tecnico-gestion-administrativa",
-    "admin:laboral/grupo-iii-auxiliar-tecnico-educativo",
-    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-industrial"
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-forestal",
+    "admin:laboral/grupo-v-ordenanza"
   ]
 }
