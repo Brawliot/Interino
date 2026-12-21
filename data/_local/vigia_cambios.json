@@ -1,9 +1,17 @@
 {
-  "generado": "2026-12-20T14:07:47",
+  "generado": "2026-12-21T17:37:01",
   "cambios": [
-    "admin:funcionario/cuerpo-tecnico-terapia-ocupacional",
-    "admin:funcionario/cuerpo-tecnico-logopedia",
-    "admin:laboral/grupo-iv-auxiliar-de-laboratorio",
-    "admin:laboral/grupo-iv-vigilante-de-carreteras"
+    "admin:funcionario/cuerpo-superior-ingenieria-de-minas",
+    "admin:funcionario/cuerpo-superior-medicina",
+    "admin:funcionario/cuerpo-tecnico-educacion-social",
+    "admin:funcionario/cuerpo-tecnico-escala-educativa",
+    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-enfermeria",
+    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-sistemas-e-informatica",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-en-topografia",
+    "admin:funcionario/cuerpo-tecnico-trabajo-social",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-agricola",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-de-obras-publicas",
+    "admin:laboral/grupo-iv-auxiliar-de-enfermeria",
+    "admin:laboral/grupo-v-ordenanza"
   ]
 }
