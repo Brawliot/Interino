@@ -1,10 +1,8 @@
 {
-  "generado": "2026-12-22T15:36:41",
+  "generado": "2026-12-23T15:33:25",
   "cambios": [
-    "admin:funcionario/cuerpo-superior-ingenieria-industrial",
-    "admin:funcionario/cuerpo-superior-ingenieria-de-montes",
-    "admin:funcionario/cuerpo-superior-juridica",
-    "admin:funcionario/cuerpo-superior-veterinaria",
-    "admin:laboral/grupo-iv-ayudante-de-cocina"
+    "admin:funcionario/cuerpo-tecnico-arquitectura-tecnica",
+    "admin:laboral/grupo-iv-auxiliar-de-laboratorio",
+    "admin:laboral/grupo-v-ordenanza"
   ]
 }
