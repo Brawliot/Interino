@@ -1,8 +1,9 @@
 {
-  "generado": "2026-12-23T15:33:25",
+  "generado": "2026-12-24T15:29:34",
   "cambios": [
-    "admin:funcionario/cuerpo-tecnico-arquitectura-tecnica",
-    "admin:laboral/grupo-iv-auxiliar-de-laboratorio",
-    "admin:laboral/grupo-v-ordenanza"
+    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-educacion-social",
+    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-enfermeria",
+    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-fisioterapia",
+    "admin:laboral/grupo-iv-vigilante-de-carreteras"
   ]
 }
