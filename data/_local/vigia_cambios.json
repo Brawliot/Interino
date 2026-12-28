@@ -1,6 +1,9 @@
 {
-  "generado": "2026-12-26T14:41:37",
+  "generado": "2026-12-28T18:35:50",
   "cambios": [
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-archivos-bibliotecas-y-museos-museos"
+    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-archivos-bibliotecas-y-museos-museos",
+    "admin:laboral/grupo-iii-auxiliar-tecnico-educativo",
+    "admin:laboral/grupo-iv-auxiliar-de-laboratorio",
+    "admin:laboral/grupo-iv-ayudante-de-cocina"
   ]
 }
