@@ -1,17 +1,11 @@
 {
-  "generado": "2026-12-31T16:02:00",
+  "generado": "2027-01-01T16:24:50",
   "cambios": [
-    "admin:funcionario/cuerpo-superior-ingenieria-de-montes",
-    "admin:funcionario/cuerpo-superior-quimica",
-    "admin:funcionario/cuerpo-superior-juridica",
-    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-enfermeria",
-    "admin:funcionario/cuerpo-tecnico-arquitectura-tecnica",
-    "admin:funcionario/cuerpo-tecnico-educacion-social",
-    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-fisioterapia",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-archivos-bibliotecas-y-museos",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-archivos-bibliotecas-y-museos-archivos",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-prevencion-en-riesgos-laborales",
-    "admin:funcionario/cuerpo-tecnico-escala-tecnica-de-sistemas-e-informatica",
-    "admin:funcionario/cuerpo-tecnico-gestion-administrativa"
+    "admin:funcionario/cuerpo-tecnico-escala-sociosanitaria-educacion-social",
+    "admin:funcionario/cuerpo-tecnico-ingenieria-tecnica-forestal",
+    "admin:funcionario/cuerpo-tecnico-logopedia",
+    "admin:funcionario/cuerpo-tecnico-terapia-ocupacional",
+    "admin:funcionario/cuerpo-tecnico-trabajo-social",
+    "admin:laboral/grupo-iii-auxiliar-tecnico-educativo"
   ]
 }
